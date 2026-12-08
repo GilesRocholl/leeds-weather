@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:24:55.837913+00:00",
+ "updated": "2026-12-08T22:15:42.205910+00:00",
  "place": "Leeds",
  "days": [
   {
@@ -10,22 +10,22 @@
    "hi": 11,
    "lo": 7,
    "rain": 16,
-   "wind": 9,
-   "gust": 19,
+   "wind": 11,
+   "gust": 23,
    "sun": 0.8751833333333333,
-   "drone": true
+   "drone": false
   },
   {
    "name": "Wed",
    "date": "9 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
+   "icon": "cloud",
+   "text": "Cloudy",
    "hi": 12,
    "lo": 11,
    "rain": 18,
-   "wind": 15,
-   "gust": 31,
-   "sun": 0.0,
+   "wind": 16,
+   "gust": 34,
+   "sun": 0.5543888888888889,
    "drone": false
   },
   {
@@ -34,11 +34,11 @@
    "icon": "drizzle",
    "text": "Drizzle",
    "hi": 12,
-   "lo": 6,
+   "lo": 5,
    "rain": 88,
-   "wind": 16,
-   "gust": 33,
-   "sun": 1.1087277777777778,
+   "wind": 17,
+   "gust": 36,
+   "sun": 1.2987027777777778,
    "drone": false
   },
   {
@@ -46,37 +46,37 @@
    "date": "11 Dec",
    "icon": "cloud",
    "text": "Cloudy",
-   "hi": 6,
-   "lo": 0,
+   "hi": 5,
+   "lo": -1,
    "rain": 22,
    "wind": 8,
-   "gust": 14,
+   "gust": 15,
    "sun": 6.866138888888888,
    "drone": true
   },
   {
    "name": "Sat",
    "date": "12 Dec",
-   "icon": "snow",
-   "text": "Snow",
-   "hi": 8,
-   "lo": -1,
+   "icon": "rain",
+   "text": "Rain",
+   "hi": 2,
+   "lo": -3,
    "rain": 59,
    "wind": 7,
-   "gust": 12,
+   "gust": 13,
    "sun": 6.728522222222223,
    "drone": false
   },
   {
    "name": "Sun",
    "date": "13 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
-   "hi": 11,
-   "lo": 5,
+   "icon": "rain",
+   "text": "Rain",
+   "hi": 7,
+   "lo": 2,
    "rain": 57,
-   "wind": 20,
-   "gust": 36,
+   "wind": 14,
+   "gust": 26,
    "sun": 0.0,
    "drone": false
   },
@@ -85,13 +85,13 @@
    "date": "14 Dec",
    "icon": "drizzle",
    "text": "Drizzle",
-   "hi": 7,
+   "hi": 12,
    "lo": 6,
    "rain": 30,
-   "wind": 19,
-   "gust": 35,
+   "wind": 8,
+   "gust": 14,
    "sun": 0.0,
-   "drone": false
+   "drone": true
   }
  ]
 }
