@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-09T11:04:19.816618+00:00",
+ "updated": "2026-12-09T14:06:52.999485+00:00",
  "place": "Leeds",
  "days": [
   {
    "name": "Today",
    "date": "9 Dec",
-   "icon": "cloud",
-   "text": "Cloudy",
+   "icon": "drizzle",
+   "text": "Drizzle",
    "hi": 12,
    "lo": 11,
    "rain": 45,
    "wind": 15,
    "gust": 31,
-   "sun": 0.0,
+   "sun": 0.027194444444444445,
    "drone": false
   },
   {
