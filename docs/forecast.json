@@ -1,31 +1,18 @@
 {
- "updated": "2026-12-10T22:37:17.017438+00:00",
+ "updated": "2026-12-11T02:02:52.837747+00:00",
  "place": "Leeds",
  "days": [
   {
    "name": "Today",
-   "date": "10 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
-   "hi": 12,
-   "lo": 6,
-   "rain": 100,
-   "wind": 16,
-   "gust": 34,
-   "sun": 1.0,
-   "drone": false
-  },
-  {
-   "name": "Fri",
    "date": "11 Dec",
    "icon": "cloud",
    "text": "Cloudy",
    "hi": 6,
    "lo": 1,
    "rain": 0,
-   "wind": 9,
-   "gust": 18,
-   "sun": 6.541991666666666,
+   "wind": 8,
+   "gust": 16,
+   "sun": 6.002461111111112,
    "drone": true
   },
   {
@@ -34,11 +21,11 @@
    "icon": "drizzle",
    "text": "Drizzle",
    "hi": 9,
-   "lo": 0,
-   "rain": 78,
-   "wind": 11,
-   "gust": 22,
-   "sun": 0.0,
+   "lo": 1,
+   "rain": 82,
+   "wind": 10,
+   "gust": 21,
+   "sun": 0.35883055555555554,
    "drone": false
   },
   {
@@ -48,10 +35,10 @@
    "text": "Drizzle",
    "hi": 9,
    "lo": 7,
-   "rain": 41,
-   "wind": 14,
-   "gust": 27,
-   "sun": 4.054119444444445,
+   "rain": 45,
+   "wind": 12,
+   "gust": 25,
+   "sun": 3.5296055555555554,
    "drone": false
   },
   {
@@ -61,7 +48,7 @@
    "text": "Drizzle",
    "hi": 13,
    "lo": 9,
-   "rain": 51,
+   "rain": 45,
    "wind": 13,
    "gust": 25,
    "sun": 0.0,
@@ -74,7 +61,7 @@
    "text": "Drizzle",
    "hi": 13,
    "lo": 9,
-   "rain": 41,
+   "rain": 45,
    "wind": 10,
    "gust": 19,
    "sun": 0.0,
@@ -87,10 +74,23 @@
    "text": "Drizzle",
    "hi": 9,
    "lo": 3,
-   "rain": 58,
+   "rain": 51,
    "wind": 10,
    "gust": 18,
    "sun": 0.0,
+   "drone": false
+  },
+  {
+   "name": "Thu",
+   "date": "17 Dec",
+   "icon": "rain",
+   "text": "Rain",
+   "hi": 9,
+   "lo": 3,
+   "rain": 59,
+   "wind": 16,
+   "gust": 36,
+   "sun": 4.380805555555556,
    "drone": false
   }
  ]
