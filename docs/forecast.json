@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:45:40.854826+00:00",
+ "updated": "2026-12-13T13:48:22.614594+00:00",
  "place": "Leeds",
  "days": [
   {
@@ -9,10 +9,10 @@
    "text": "Drizzle",
    "hi": 10,
    "lo": 8,
-   "rain": 3,
+   "rain": 10,
    "wind": 15,
    "gust": 31,
-   "sun": 0.0,
+   "sun": 1.0,
    "drone": false
   },
   {
@@ -22,9 +22,9 @@
    "text": "Drizzle",
    "hi": 13,
    "lo": 8,
-   "rain": 78,
-   "wind": 14,
-   "gust": 29,
+   "rain": 45,
+   "wind": 13,
+   "gust": 27,
    "sun": 0.0,
    "drone": false
   },
@@ -35,10 +35,10 @@
    "text": "Drizzle",
    "hi": 13,
    "lo": 10,
-   "rain": 55,
+   "rain": 35,
    "wind": 16,
    "gust": 30,
-   "sun": 0.0,
+   "sun": 1.9639527777777777,
    "drone": false
   },
   {
@@ -61,7 +61,7 @@
    "text": "Drizzle",
    "hi": 9,
    "lo": 6,
-   "rain": 67,
+   "rain": 60,
    "wind": 20,
    "gust": 37,
    "sun": 0.0,
@@ -74,10 +74,10 @@
    "text": "Drizzle",
    "hi": 9,
    "lo": 6,
-   "rain": 69,
+   "rain": 51,
    "wind": 16,
    "gust": 30,
-   "sun": 6.172386111111111,
+   "sun": 6.324525,
    "drone": false
   },
   {
@@ -87,7 +87,7 @@
    "text": "Cloudy",
    "hi": 6,
    "lo": 0,
-   "rain": 53,
+   "rain": 49,
    "wind": 13,
    "gust": 25,
    "sun": 2.455461111111111,
