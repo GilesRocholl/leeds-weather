@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:57:31.011618+00:00",
+ "updated": "2026-12-14T19:44:58.861186+00:00",
  "place": "Leeds",
  "days": [
   {
@@ -10,9 +10,9 @@
    "hi": 13,
    "lo": 8,
    "rain": 80,
-   "wind": 13,
-   "gust": 27,
-   "sun": 1.0842916666666667,
+   "wind": 12,
+   "gust": 25,
+   "sun": 0.2616861111111111,
    "drone": false
   },
   {
@@ -21,24 +21,24 @@
    "icon": "drizzle",
    "text": "Drizzle",
    "hi": 14,
-   "lo": 11,
+   "lo": 10,
    "rain": 65,
    "wind": 13,
-   "gust": 28,
+   "gust": 27,
    "sun": 0.0,
    "drone": false
   },
   {
    "name": "Wed",
    "date": "16 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
+   "icon": "rain",
+   "text": "Rain",
    "hi": 12,
-   "lo": 5,
+   "lo": 4,
    "rain": 83,
-   "wind": 12,
-   "gust": 26,
-   "sun": 0.0,
+   "wind": 11,
+   "gust": 22,
+   "sun": 3.9669916666666665,
    "drone": false
   },
   {
@@ -46,12 +46,12 @@
    "date": "17 Dec",
    "icon": "cloud",
    "text": "Cloudy",
-   "hi": 7,
-   "lo": 3,
+   "hi": 8,
+   "lo": 4,
    "rain": 57,
-   "wind": 13,
-   "gust": 25,
-   "sun": 5.935608333333333,
+   "wind": 16,
+   "gust": 31,
+   "sun": 5.196547222222222,
    "drone": false
   },
   {
@@ -59,12 +59,12 @@
    "date": "18 Dec",
    "icon": "drizzle",
    "text": "Drizzle",
-   "hi": 7,
-   "lo": 6,
+   "hi": 8,
+   "lo": 3,
    "rain": 59,
-   "wind": 15,
-   "gust": 28,
-   "sun": 5.98875,
+   "wind": 17,
+   "gust": 31,
+   "sun": 2.9811222222222225,
    "drone": false
   },
   {
@@ -73,24 +73,24 @@
    "icon": "drizzle",
    "text": "Drizzle",
    "hi": 6,
-   "lo": 5,
+   "lo": 3,
    "rain": 77,
-   "wind": 6,
-   "gust": 12,
-   "sun": 6.241761111111111,
+   "wind": 13,
+   "gust": 25,
+   "sun": 6.328375,
    "drone": false
   },
   {
    "name": "Sun",
    "date": "20 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
-   "hi": 8,
+   "icon": "rain",
+   "text": "Rain",
+   "hi": 7,
    "lo": 5,
    "rain": 27,
-   "wind": 13,
-   "gust": 25,
-   "sun": 4.444072222222222,
+   "wind": 15,
+   "gust": 28,
+   "sun": 3.452258333333333,
    "drone": false
   }
  ]
