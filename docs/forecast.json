@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:08:31.691194+00:00",
+ "updated": "2026-12-27T07:20:16.233302+00:00",
  "place": "Leeds",
  "days": [
   {
@@ -10,22 +10,22 @@
    "hi": 11,
    "lo": 5,
    "rain": 90,
-   "wind": 19,
-   "gust": 39,
+   "wind": 20,
+   "gust": 41,
    "sun": 0.0,
    "drone": false
   },
   {
    "name": "Mon",
    "date": "28 Dec",
-   "icon": "drizzle",
-   "text": "Drizzle",
+   "icon": "cloud",
+   "text": "Cloudy",
    "hi": 11,
    "lo": 8,
    "rain": 10,
    "wind": 16,
    "gust": 34,
-   "sun": 2.247872222222222,
+   "sun": 2.9466472222222224,
    "drone": false
   },
   {
@@ -37,7 +37,7 @@
    "lo": 7,
    "rain": 90,
    "wind": 17,
-   "gust": 34,
+   "gust": 35,
    "sun": 4.557752777777778,
    "drone": false
   },
