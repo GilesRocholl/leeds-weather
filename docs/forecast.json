@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:13:13.612946+00:00",
+ "updated": "2026-12-30T21:57:24.297046+00:00",
  "place": "Leeds",
  "days": [
   {
@@ -11,7 +11,7 @@
    "lo": 3,
    "rain": 47,
    "wind": 12,
-   "gust": 25,
+   "gust": 26,
    "sun": 2.5771527777777776,
    "drone": false
   },
@@ -23,9 +23,9 @@
    "hi": 5,
    "lo": 2,
    "rain": 86,
-   "wind": 18,
-   "gust": 38,
-   "sun": 3.0168,
+   "wind": 15,
+   "gust": 32,
+   "sun": 3.285572222222222,
    "drone": false
   },
   {
@@ -37,20 +37,20 @@
    "lo": 1,
    "rain": 6,
    "wind": 10,
-   "gust": 17,
-   "sun": 3.048122222222222,
-   "drone": true
+   "gust": 20,
+   "sun": 4.207475,
+   "drone": false
   },
   {
    "name": "Sat",
    "date": "2 Jan",
-   "icon": "drizzle",
-   "text": "Drizzle",
+   "icon": "cloud",
+   "text": "Cloudy",
    "hi": 5,
    "lo": 1,
    "rain": 4,
-   "wind": 15,
-   "gust": 28,
+   "wind": 11,
+   "gust": 20,
    "sun": 6.311216666666667,
    "drone": false
   },
@@ -62,21 +62,21 @@
    "hi": 4,
    "lo": 0,
    "rain": 12,
-   "wind": 11,
-   "gust": 21,
+   "wind": 10,
+   "gust": 19,
    "sun": 6.340086111111112,
-   "drone": false
+   "drone": true
   },
   {
    "name": "Mon",
    "date": "4 Jan",
-   "icon": "cloud",
-   "text": "Cloudy",
-   "hi": 3,
-   "lo": -3,
+   "icon": "rain",
+   "text": "Rain",
+   "hi": 5,
+   "lo": -2,
    "rain": 47,
-   "wind": 7,
-   "gust": 13,
+   "wind": 17,
+   "gust": 32,
    "sun": 0.010347222222222223,
    "drone": false
   },
@@ -85,11 +85,11 @@
    "date": "5 Jan",
    "icon": "drizzle",
    "text": "Drizzle",
-   "hi": 4,
-   "lo": 1,
+   "hi": 6,
+   "lo": 4,
    "rain": 49,
-   "wind": 7,
-   "gust": 12,
+   "wind": 10,
+   "gust": 18,
    "sun": 0.0,
    "drone": false
   }
